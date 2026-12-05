@@ -15,3 +15,7 @@ release/LightRAG-Manager-v1.0.0/
 lrm-tmp/
 _tmp/
 diag-*.txt
+
+# 真实配置（含 API key），只提交 .example
+*.env
+!*.env.example
